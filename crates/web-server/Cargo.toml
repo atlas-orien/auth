@@ -19,9 +19,8 @@ serde_json.workspace = true
 validator.workspace = true
 thiserror.workspace = true
 time.workspace = true
-axum = {version = "0.8.8", features = ["macros", "multipart"]}
+axum = {version = "0.8", features = ["macros", "multipart"]}
 toolcraft-config= {version = "0.2.0"}
 toolcraft-axum-kit = {version = "0.2.9"}
 toolcraft-jwt= {version = "0.3.4"}
-toolcraft-utils= {version = "0.2.2"}
 url = "2"
